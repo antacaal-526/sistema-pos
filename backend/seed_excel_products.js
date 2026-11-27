@@ -33,7 +33,7 @@ db.serialize(() => {
     ['26', 'PIMIENTA NEGRA ENTERA 125 G', 9950, 0, 5],
     ['27', 'ALMENDRA DULCE 125 G', 4350, 2, 5],
     ['28', 'ALMENDRA NATURAL 125 G', 7000, 7, 5],
-    ['29', 'COCO DESHIDRATADO 250 G', 12700, 0, 5],
+    ['29', 'COCO RALLADO CON AZÚCAR 250 G', 9300, 0, 5],
     ['30', 'PIMIENTA BLANCA MOLIDA 50 G', 3650, 12, 5],
     ['31', 'ALMENDRA DULCE 50 G', 1900, 22, 5],
     ['32', 'ALMENDRA NATURAL 50 G', 3200, 14, 5],
@@ -87,7 +87,7 @@ db.serialize(() => {
     ['95', 'CIRUELA PASA 500 G', 19900, 12, 5],
     ['96', 'CIRUELA PASA 250 G', 10250, 10, 5],
     ['97', 'CIRUELA PASA 125 G', 5400, 10, 5],
-    ['98', 'COCO DESHIDRATADO 125 G', 6600, 0, 5],
+    ['98', 'COCO RALLADO CON AZÚCAR 125 G', 4900, 0, 5],
     ['100', 'SEMILLA DE CALABAZA 125 G', 7600, 11, 5],
     ['101', 'MORITAS 120 G', 4000, 7, 5],
     ['102', 'CANELA 25 G', 4000, 46, 5],
@@ -103,8 +103,8 @@ db.serialize(() => {
     ['133', 'CHOCO KRISPIS 400 G', 7850, 10, 5],
     ['134', 'CHOCO KRISPIS 200 G', 4200, 6, 5],
     ['135', '5 X 20 250 G', 6800, 9, 5],
-    ['136', 'COCO SIN AZUCAR 125 G', 6600, 0, 5],
-    ['137', 'COCO SIN AZUCAR 250G', 10000, 0, 5],
+    ['136', 'COCO SIN AZÚCAR 125 G', 6750, 0, 5],
+    ['137', 'COCO SIN AZÚCAR 250 G', 12850, 0, 5],
     ['140', '6 X 20 250 g', 6800, 4, 5],
     ['143', 'DULCE AJONJOLI X 100 UN', 16650, 11, 5],
     ['144', 'DULCE DE AJONJOLI 50 UN', 8600, 17, 5],
@@ -244,6 +244,8 @@ db.serialize(() => {
     ['417', 'haba x 12', 22800, 0, 5],
     ['418', 'huevos 50 g', 2300, 5, 5],
     ['419', 'huevos 100g', 4550, 5, 5],
+    ['422', 'COCO RALLADO SIN AZÚCAR 125 G', 6750, 0, 5],
+    ['421', 'COCO RALLADO SIN AZÚCAR 250 G', 12850, 0, 5],
     ['433', 'GRANOLA ROJA O DIETETICA', 11000, 55, 5]
   ];
 
@@ -257,6 +259,6 @@ db.serialize(() => {
 
   db.run('COMMIT;', (err) => {
     if (err) console.error('Error al hacer COMMIT:', err.message);
-    else console.log('✅ 239 productos importados en tiempo récord.');
+    else console.log(`✅ ${products.length} productos importados en tiempo récord.`);
   });
 });

@@ -33,6 +33,18 @@ async function initDatabase() {
     await turso.execute(`CREATE TABLE IF NOT EXISTS users (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, username TEXT UNIQUE, password TEXT, role TEXT)`);
     await turso.execute(`CREATE TABLE IF NOT EXISTS shifts (id INTEGER PRIMARY KEY AUTOINCREMENT, user_name TEXT, start_amount REAL, end_amount REAL, cash_sales REAL DEFAULT 0, transfer_sales REAL DEFAULT 0, total_sales REAL DEFAULT 0, status TEXT DEFAULT 'abierto', opened_at DATETIME DEFAULT CURRENT_TIMESTAMP, closed_at DATETIME)`);
     await turso.execute(`CREATE TABLE IF NOT EXISTS products (barcode TEXT PRIMARY KEY, name TEXT, sale_price REAL, stock INTEGER, min_stock INTEGER DEFAULT 3)`);
+    await turso.execute(`
+      INSERT INTO products (barcode, name, sale_price, stock, min_stock) VALUES
+        ('98', 'COCO RALLADO CON AZÚCAR 125 G', 4900, 0, 5),
+        ('29', 'COCO RALLADO CON AZÚCAR 250 G', 9300, 0, 5),
+        ('136', 'COCO SIN AZÚCAR 125 G', 6750, 0, 5),
+        ('137', 'COCO SIN AZÚCAR 250 G', 12850, 0, 5),
+        ('422', 'COCO RALLADO SIN AZÚCAR 125 G', 6750, 0, 5),
+        ('421', 'COCO RALLADO SIN AZÚCAR 250 G', 12850, 0, 5)
+      ON CONFLICT(barcode) DO UPDATE SET
+        name = excluded.name,
+        sale_price = excluded.sale_price
+    `);
     await turso.execute(`CREATE TABLE IF NOT EXISTS sales (id INTEGER PRIMARY KEY AUTOINCREMENT, shift_id INTEGER, user_name TEXT, invoice_number TEXT, customer_doc TEXT, customer_name TEXT, subtotal REAL, tax_amount REAL DEFAULT 0, total REAL, payment_method TEXT, amount_paid REAL, change_given REAL, sale_type TEXT, created_at DATETIME DEFAULT CURRENT_TIMESTAMP)`);
     await turso.execute(`CREATE TABLE IF NOT EXISTS sale_items (id INTEGER PRIMARY KEY AUTOINCREMENT, sale_id INTEGER, product_barcode TEXT, product_name TEXT, quantity INTEGER, unit_price REAL, subtotal REAL)`);
     await turso.execute(`CREATE TABLE IF NOT EXISTS transactions (id INTEGER PRIMARY KEY AUTOINCREMENT, type TEXT, category TEXT, description TEXT, amount REAL, user_name TEXT, created_at DATETIME DEFAULT CURRENT_TIMESTAMP)`);

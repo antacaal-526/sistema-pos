@@ -28,7 +28,7 @@ const productosActualizados = [
   { barcode: "26", nombre: "PIMIENTA NEGRA ENTERA 125 G", stock: 6, precio: 9950, min_stock: 5 },
   { barcode: "27", nombre: "ALMENDRA DULCE 125 G", stock: 5, precio: 4350, min_stock: 5 },
   { barcode: "28", nombre: "ALMENDRA NATURAL 125 G", stock: 9, precio: 7000, min_stock: 5 },
-  { barcode: "29", nombre: "COCO DESHIDRATADO 250 G", stock: 0, precio: 12700, min_stock: 5 },
+  { barcode: "29", nombre: "COCO RALLADO CON AZÚCAR 250 G", stock: 0, precio: 9300, min_stock: 5 },
   { barcode: "30", nombre: "PIMIENTA BLANCA MOLIDA 50 G", stock: 11, precio: 3650, min_stock: 5 },
   { barcode: "31", nombre: "ALMENDRA DULCE 50 G", stock: 22, precio: 1900, min_stock: 5 },
   { barcode: "32", nombre: "ALMENDRA NATURAL 50 G", stock: 15, precio: 3200, min_stock: 5 },
@@ -82,7 +82,7 @@ const productosActualizados = [
   { barcode: "95", nombre: "CIRUELA PASA 500 G", stock: 12, precio: 19900, min_stock: 5 },
   { barcode: "96", nombre: "CIRUELA PASA 250 G", stock: 10, precio: 10250, min_stock: 5 },
   { barcode: "97", nombre: "CIRUELA PASA 125 G", stock: 10, precio: 5400, min_stock: 5 },
-  { barcode: "98", nombre: "COCO DESHIDRATADO 125 G", stock: 0, precio: 6600, min_stock: 5 },
+  { barcode: "98", nombre: "COCO RALLADO CON AZÚCAR 125 G", stock: 0, precio: 4900, min_stock: 5 },
   { barcode: "100", nombre: "SEMILLA DE CALABAZA 125 G", stock: 13, precio: 7600, min_stock: 5 },
   { barcode: "101", nombre: "MORITAS 120 G", stock: 9, precio: 4000, min_stock: 5 },
   { barcode: "102", nombre: "CANELA 25 G", stock: 47, precio: 4000, min_stock: 5 },
@@ -98,8 +98,8 @@ const productosActualizados = [
   { barcode: "133", nombre: "CHOCO KRISPIS 400 G", stock: 10, precio: 7850, min_stock: 5 },
   { barcode: "134", nombre: "CHOCO KRISPIS 200 G", stock: 6, precio: 4200, min_stock: 5 },
   { barcode: "135", nombre: "5 X 20 250 G", stock: 9, precio: 6800, min_stock: 5 },
-  { barcode: "136", nombre: "COCO SIN AZUCAR 125 G", stock: 0, precio: 6600, min_stock: 5 },
-  { barcode: "137", nombre: "COCO SIN AZUCAR 250G", stock: 0, precio: 10000, min_stock: 5 },
+  { barcode: "136", nombre: "COCO SIN AZÚCAR 125 G", stock: 0, precio: 6750, min_stock: 5 },
+  { barcode: "137", nombre: "COCO SIN AZÚCAR 250 G", stock: 0, precio: 12850, min_stock: 5 },
   { barcode: "140", nombre: "6 X 20 250 g", stock: 4, precio: 6800, min_stock: 5 },
   { barcode: "143", nombre: "DULCE AJONJOLI X 100 UN", stock: 12, precio: 16650, min_stock: 5 },
   { barcode: "144", nombre: "DULCE DE AJONJOLI 50 UN", stock: 17, precio: 8600, min_stock: 5 },
@@ -239,6 +239,8 @@ const productosActualizados = [
   { barcode: "417", nombre: "haba x 12", stock: 0, precio: 22800, min_stock: 5 },
   { barcode: "418", nombre: "huevos 50 g", stock: 5, precio: 2300, min_stock: 5 },
   { barcode: "419", nombre: "huevos 100g", stock: 5, precio: 4550, min_stock: 5 },
+  { barcode: "422", nombre: "COCO RALLADO SIN AZÚCAR 125 G", stock: 0, precio: 6750, min_stock: 5 },
+  { barcode: "421", nombre: "COCO RALLADO SIN AZÚCAR 250 G", stock: 0, precio: 12850, min_stock: 5 },
   { barcode: "433", nombre: "GRANOLA ROJA O DIETETICA", stock: 55, precio: 11000, min_stock: 5 }
 ];
 
